@@ -1,45 +1,80 @@
 {
-  "last_updated": "2026-11-03T19:25:37.466718",
+  "last_updated": "2026-12-04T20:41:37.245927",
   "updates_at": "8:00 AM Eastern",
-  "total_coaches": 28,
+  "total_coaches": 127,
   "locals": {
     "Alvinston": {
-      "count": 3,
+      "count": 1,
       "coaches": [
-        {
-          "name": "Brock Shea",
-          "position": "13U DS Head Coach",
-          "reg_id": "6679516"
-        },
         {
           "name": "Kevin Tizzard",
           "position": "9U D Head Coach",
           "reg_id": "6900238"
-        },
-        {
-          "name": "Paul Aarts",
-          "position": "18U C Assistant Coach",
-          "reg_id": "5900579"
         }
       ]
     },
     "Blenheim": {
-      "count": 6,
+      "count": 15,
       "coaches": [
         {
           "name": "Anderson Fenton",
-          "position": "13U C Assistant Coach",
-          "reg_id": "0"
+          "position": "15U D Assistant Coach",
+          "reg_id": "0 - Update NCCP number in roster"
         },
         {
           "name": "Brad Vannieuwenhuyze",
-          "position": "11U C Assistant Coach",
-          "reg_id": "7143137"
+          "position": "11U D Assistant Coach",
+          "reg_id": "7143137 - Baseball Canada profile not found"
+        },
+        {
+          "name": "Chris Cunningham",
+          "position": "11U D Head Coach",
+          "reg_id": "6206644"
+        },
+        {
+          "name": "Chris Hill",
+          "position": "11U D Assistant Coach",
+          "reg_id": "1187725"
+        },
+        {
+          "name": "Chris Ptaszynski",
+          "position": "11U D Assistant Coach",
+          "reg_id": "6991392"
+        },
+        {
+          "name": "Dave Carey",
+          "position": "11U D Assistant Coach",
+          "reg_id": "6833325"
         },
         {
           "name": "Jeremy Osborne",
           "position": "18U C Assistant Coach",
           "reg_id": "6491570"
+        },
+        {
+          "name": "Jeremy Osborne",
+          "position": "15U D Assistant Coach",
+          "reg_id": "6491570"
+        },
+        {
+          "name": "Mark Vandevelde",
+          "position": "18U C Assistant Coach",
+          "reg_id": "6212982"
+        },
+        {
+          "name": "Mark Vandevelde",
+          "position": "15U D Assistant Coach",
+          "reg_id": "6212982"
+        },
+        {
+          "name": "Matt Hall",
+          "position": "15U D Head Coach",
+          "reg_id": "5886048"
+        },
+        {
+          "name": "Matt Knights",
+          "position": "11U D Assistant Coach",
+          "reg_id": "5612943"
         },
         {
           "name": "Owen Butzer",
@@ -54,16 +89,127 @@
         {
           "name": "Stu Schaafsma",
           "position": "15U D Assistant Coach",
-          "reg_id": "6284515"
+          "reg_id": "6284515 - Baseball Canada profile not found"
         }
       ]
     },
     "Chatham": {
-      "count": 0,
-      "coaches": []
+      "count": 22,
+      "coaches": [
+        {
+          "name": "Adam Van Kesteren",
+          "position": "15U B Assistant Coach",
+          "reg_id": "6965697"
+        },
+        {
+          "name": "Andy Stead",
+          "position": "13U B Assistant Coach",
+          "reg_id": "6682446"
+        },
+        {
+          "name": "Brad Oickle",
+          "position": "12U B Assistant Coach",
+          "reg_id": "7096053"
+        },
+        {
+          "name": "Brittany White",
+          "position": "12U B Head Coach",
+          "reg_id": "6435694"
+        },
+        {
+          "name": "Bryan Parker",
+          "position": "18U B Assistant Coach",
+          "reg_id": "6050614"
+        },
+        {
+          "name": "Chad Sherman",
+          "position": "13U B Assistant Coach",
+          "reg_id": "5708149"
+        },
+        {
+          "name": "Chris Lassaline",
+          "position": "15U B Assistant Coach",
+          "reg_id": "6209031"
+        },
+        {
+          "name": "Craig Smith",
+          "position": "11U B Assistant Coach",
+          "reg_id": "6450668"
+        },
+        {
+          "name": "Dave Vanmiddelkoop",
+          "position": "10U B Assistant Coach",
+          "reg_id": "6942005"
+        },
+        {
+          "name": "Derek Quigley",
+          "position": "12U B Assistant Coach",
+          "reg_id": "975535"
+        },
+        {
+          "name": "Ed Huynh",
+          "position": "11U B Assistant Coach",
+          "reg_id": "6784175"
+        },
+        {
+          "name": "Harrison Oickle",
+          "position": "12U B Assistant Coach",
+          "reg_id": "6717988"
+        },
+        {
+          "name": "Jarrod Tewkesbury",
+          "position": "18U B Assistant Coach",
+          "reg_id": "6119465"
+        },
+        {
+          "name": "Jennifer Johnstone",
+          "position": "10U B Assistant Coach",
+          "reg_id": "7119815"
+        },
+        {
+          "name": "Jerome Bourassa",
+          "position": "15U B Assistant Coach",
+          "reg_id": "6533289"
+        },
+        {
+          "name": "Jonathan Presley",
+          "position": "14U B Assistant Coach",
+          "reg_id": "6220429"
+        },
+        {
+          "name": "Kevin Stead",
+          "position": "13U B Head Coach",
+          "reg_id": "6291538"
+        },
+        {
+          "name": "Matthew Frain",
+          "position": "14U B Assistant Coach",
+          "reg_id": "6490174"
+        },
+        {
+          "name": "Mike Crow",
+          "position": "15U B Assistant Coach",
+          "reg_id": "6412607"
+        },
+        {
+          "name": "Nate Lankhof",
+          "position": "13U B Assistant Coach",
+          "reg_id": "6954397"
+        },
+        {
+          "name": "Paul Marchand",
+          "position": "10U B Head Coach",
+          "reg_id": "6095538"
+        },
+        {
+          "name": "Wil Devine",
+          "position": "14U B Assistant Coach",
+          "reg_id": "6781441"
+        }
+      ]
     },
     "Corunna": {
-      "count": 4,
+      "count": 10,
       "coaches": [
         {
           "name": "Chuck Randall",
@@ -71,9 +217,34 @@
           "reg_id": "6569961"
         },
         {
-          "name": "Jamie Beauchamp",
-          "position": "9U HS Assistant Coach",
-          "reg_id": "7140169"
+          "name": "Jeremy Fisher",
+          "position": "11U D Assistant Coach",
+          "reg_id": "6822069"
+        },
+        {
+          "name": "Joe Marinaro",
+          "position": "15U D Assistant Coach",
+          "reg_id": "6382291"
+        },
+        {
+          "name": "Jon Anderson",
+          "position": "15U D Assistant Coach",
+          "reg_id": "6230949"
+        },
+        {
+          "name": "Marc Nead",
+          "position": "13U D Assistant Coach",
+          "reg_id": "6487931"
+        },
+        {
+          "name": "Mark Gibson",
+          "position": "11U D Head Coach",
+          "reg_id": "6690074"
+        },
+        {
+          "name": "Mark Mckillican",
+          "position": "11U D Assistant Coach",
+          "reg_id": "6844953"
         },
         {
           "name": "Mike Tyndall",
@@ -81,108 +252,427 @@
           "reg_id": "1228234"
         },
         {
-          "name": "Rob Barr",
-          "position": "9U HS Assistant Coach",
-          "reg_id": "7070673"
+          "name": "Randy Pauling",
+          "position": "11U D Assistant Coach",
+          "reg_id": "6626645"
+        },
+        {
+          "name": "Wade Glass",
+          "position": "13U D Assistant Coach",
+          "reg_id": "6452323"
         }
       ]
     },
     "Dresden": {
-      "count": 4,
+      "count": 12,
       "coaches": [
+        {
+          "name": "Brad Irwin",
+          "position": "11U D Assistant Coach",
+          "reg_id": "7076276"
+        },
+        {
+          "name": "Chad Van Dellen",
+          "position": "11U D Assistant Coach",
+          "reg_id": "6398148"
+        },
         {
           "name": "Dave Cameron",
           "position": "SENIOR C Assistant Coach",
           "reg_id": "1113292"
         },
         {
-          "name": "Jeff Myers",
-          "position": "18U C Assistant Coach",
-          "reg_id": "5806558"
+          "name": "Greg Wolting",
+          "position": "13U D Assistant Coach",
+          "reg_id": "6410576"
+        },
+        {
+          "name": "Ian Avery",
+          "position": "11U D Assistant Coach",
+          "reg_id": "5868485"
+        },
+        {
+          "name": "Jeremy Dell",
+          "position": "11U D Assistant Coach",
+          "reg_id": "6833202"
+        },
+        {
+          "name": "Josh Dibbley",
+          "position": "13U D Assistant Coach",
+          "reg_id": "6551323"
+        },
+        {
+          "name": "Justin Wright",
+          "position": "13U D Head Coach",
+          "reg_id": "5941976"
         },
         {
           "name": "Kurt Holmes",
           "position": "SENIOR C Assistant Coach",
-          "reg_id": "6123003"
+          "reg_id": "6123003 - Baseball Canada profile not found"
+        },
+        {
+          "name": "Mark Huston",
+          "position": "13U D Assistant Coach",
+          "reg_id": "979941"
+        },
+        {
+          "name": "Ryan Gonyou",
+          "position": "13U D Assistant Coach",
+          "reg_id": "6087541"
         },
         {
           "name": "Tim Bentley",
           "position": "SENIOR C Assistant Coach",
-          "reg_id": "6147546"
+          "reg_id": "6147546 - Baseball Canada profile not found"
         }
       ]
     },
     "Dutton": {
-      "count": 1,
-      "coaches": [
-        {
-          "name": "Erin Lundy",
-          "position": "18U DS Assistant Coach",
-          "reg_id": "7139334"
-        }
-      ]
+      "count": 0,
+      "coaches": []
     },
     "Lambton Shores": {
       "count": 0,
       "coaches": []
     },
     "Port Lambton": {
-      "count": 1,
+      "count": 13,
       "coaches": [
         {
-          "name": "Allan Hillis",
-          "position": "18U B Assistant Coach",
+          "name": "Alan Hillis",
+          "position": "18U C Assistant Coach",
           "reg_id": "5680913"
+        },
+        {
+          "name": "Cody Harper",
+          "position": "11U D Assistant Coach",
+          "reg_id": "7037448"
+        },
+        {
+          "name": "Dan Bouman",
+          "position": "13U D Assistant Coach",
+          "reg_id": "6369358"
+        },
+        {
+          "name": "Jake Prudom",
+          "position": "18U C Assistant Coach",
+          "reg_id": "6542725"
+        },
+        {
+          "name": "Jamie Donahue",
+          "position": "15U D Assistant Coach",
+          "reg_id": "1106206"
+        },
+        {
+          "name": "Jeremy Vanruymbeke",
+          "position": "18U C Assistant Coach",
+          "reg_id": "5901462"
+        },
+        {
+          "name": "Mallory Vandamme",
+          "position": "13U D Assistant Coach",
+          "reg_id": "6583579"
+        },
+        {
+          "name": "Mallory Vandamme",
+          "position": "11U D Assistant Coach",
+          "reg_id": "6583579"
+        },
+        {
+          "name": "Morgan Murphy",
+          "position": "11U D Head Coach",
+          "reg_id": "7096883"
+        },
+        {
+          "name": "Nash Lane",
+          "position": "18U C Assistant Coach",
+          "reg_id": "0 - Update NCCP number in roster"
+        },
+        {
+          "name": "Stuart Huggins",
+          "position": "13U D Head Coach",
+          "reg_id": "6941361"
+        },
+        {
+          "name": "Tom Vandevelde",
+          "position": "15U D Assistant Coach",
+          "reg_id": "6323890"
+        },
+        {
+          "name": "Tyler Jacobs",
+          "position": "13U D Assistant Coach",
+          "reg_id": "5704312"
         }
       ]
     },
     "Sarnia": {
-      "count": 3,
+      "count": 30,
       "coaches": [
+        {
+          "name": "Aaron Cassetta",
+          "position": "10U AA Head Coach",
+          "reg_id": "6761639"
+        },
+        {
+          "name": "Andrew Smith",
+          "position": "11U AA Assistant Coach",
+          "reg_id": "6797054"
+        },
+        {
+          "name": "Andrew Westlake",
+          "position": "11U A Head Coach",
+          "reg_id": "1013326"
+        },
+        {
+          "name": "Brad Blain",
+          "position": "13U AA Assistant Coach",
+          "reg_id": "6297234"
+        },
+        {
+          "name": "Brent Campbell",
+          "position": "15U AA Assistant Coach",
+          "reg_id": "6132916"
+        },
+        {
+          "name": "Bruce Dennis",
+          "position": "12U AA Assistant Coach",
+          "reg_id": "6933595"
+        },
         {
           "name": "Bruce Gray",
           "position": "22U AAA Assistant Coach",
           "reg_id": "616329"
         },
         {
-          "name": "Hilary Mcintosh",
-          "position": "13U HS Assistant Coach",
-          "reg_id": "7092385"
+          "name": "Cam Gordon",
+          "position": "15U AA Assistant Coach",
+          "reg_id": "6320660"
+        },
+        {
+          "name": "Cam Gordon",
+          "position": "12U AA Assistant Coach",
+          "reg_id": "6320660"
+        },
+        {
+          "name": "Chris Garton",
+          "position": "12U AA Assistant Coach",
+          "reg_id": "6177700"
+        },
+        {
+          "name": "Derek Smith",
+          "position": "15U AA Assistant Coach",
+          "reg_id": "6752767"
+        },
+        {
+          "name": "Eric Mclaughlin",
+          "position": "12U AA Assistant Coach",
+          "reg_id": "6774977"
+        },
+        {
+          "name": "Greg Moore",
+          "position": "13U AA Assistant Coach",
+          "reg_id": "6369363"
+        },
+        {
+          "name": "Greg Smith",
+          "position": "13U AA Assistant Coach",
+          "reg_id": "6654362"
+        },
+        {
+          "name": "Jake Taylor",
+          "position": "14U AA Assistant Coach",
+          "reg_id": "7097708"
+        },
+        {
+          "name": "Jason Hodgins",
+          "position": "14U AA Head Coach",
+          "reg_id": "6449291"
+        },
+        {
+          "name": "Joe Charette",
+          "position": "10U AA Assistant Coach",
+          "reg_id": "6860229"
+        },
+        {
+          "name": "Joel Hoadley",
+          "position": "11U A Assistant Coach",
+          "reg_id": "6743083"
+        },
+        {
+          "name": "John Bettridge",
+          "position": "10U AA Assistant Coach",
+          "reg_id": "6702741"
+        },
+        {
+          "name": "Justin Randall",
+          "position": "11U AA Head Coach",
+          "reg_id": "6574447"
+        },
+        {
+          "name": "Kyle Scott",
+          "position": "11U A Assistant Coach",
+          "reg_id": "6467246"
         },
         {
           "name": "Malcolm Verstraten",
           "position": "22U AAA Assistant Coach",
-          "reg_id": "0"
+          "reg_id": "0 - Update NCCP number in roster"
+        },
+        {
+          "name": "Marc Huyben",
+          "position": "11U AA Assistant Coach",
+          "reg_id": "5776138"
+        },
+        {
+          "name": "Matt Berglund",
+          "position": "13U AA Assistant Coach",
+          "reg_id": "1249342"
+        },
+        {
+          "name": "Matt Douglas",
+          "position": "12U AA Head Coach",
+          "reg_id": "6499737"
+        },
+        {
+          "name": "Mike Damchuk",
+          "position": "10U AA Assistant Coach",
+          "reg_id": "6812287"
+        },
+        {
+          "name": "Pete Juryn",
+          "position": "11U AA Assistant Coach",
+          "reg_id": "6657677"
+        },
+        {
+          "name": "Shane Murphy",
+          "position": "12U AA Assistant Coach",
+          "reg_id": "6583977"
+        },
+        {
+          "name": "Steve Edwardson",
+          "position": "11U AA Assistant Coach",
+          "reg_id": "6670299"
+        },
+        {
+          "name": "Steve Soetemans",
+          "position": "13U AA Head Coach",
+          "reg_id": "6661491"
         }
       ]
     },
     "Wallaceburg": {
-      "count": 3,
+      "count": 15,
       "coaches": [
         {
+          "name": "Brent Wilbur",
+          "position": "15U D Assistant Coach",
+          "reg_id": "5881764"
+        },
+        {
+          "name": "Cezar Soares",
+          "position": "15U D Assistant Coach",
+          "reg_id": "6180720"
+        },
+        {
+          "name": "Cezar Soares",
+          "position": "11U D Head Coach",
+          "reg_id": "6180720"
+        },
+        {
+          "name": "Chris Dobbelaar",
+          "position": "11U D Assistant Coach",
+          "reg_id": "6505792"
+        },
+        {
+          "name": "Dan Lane",
+          "position": "11U D Assistant Coach",
+          "reg_id": "6659037"
+        },
+        {
+          "name": "Doug Buchan",
+          "position": "15U D Assistant Coach",
+          "reg_id": "6566343"
+        },
+        {
+          "name": "Drew Walker",
+          "position": "11U D Assistant Coach",
+          "reg_id": "6789409"
+        },
+        {
+          "name": "Jared Davis",
+          "position": "15U D Assistant Coach",
+          "reg_id": "6663656"
+        },
+        {
+          "name": "Jeff Sterling",
+          "position": "15U D Assistant Coach",
+          "reg_id": "5825889"
+        },
+        {
           "name": "Kevin Johnston",
-          "position": "13U C Assistant Coach",
+          "position": "15U D Assistant Coach",
           "reg_id": "6132215"
         },
         {
-          "name": "Kristen Blair",
-          "position": "11U C Assistant Coach",
+          "name": "Kristan Blair",
+          "position": "15U D Assistant Coach",
           "reg_id": "960266"
         },
         {
-          "name": "Kristen Blair",
-          "position": "13U C Assistant Coach",
+          "name": "Kristan Blair",
+          "position": "11U D Assistant Coach",
           "reg_id": "960266"
+        },
+        {
+          "name": "Lee O'Neil",
+          "position": "11U D Assistant Coach",
+          "reg_id": "6581766"
+        },
+        {
+          "name": "Scott Blair",
+          "position": "11U D Assistant Coach",
+          "reg_id": "6569946"
+        },
+        {
+          "name": "Scott Blair",
+          "position": "15U D Assistant Coach",
+          "reg_id": "6569946"
         }
       ]
     },
     "Wyoming": {
-      "count": 3,
+      "count": 9,
       "coaches": [
         {
+          "name": "Jimmy Mccallum",
+          "position": "13U D Assistant Coach",
+          "reg_id": "6750512"
+        },
+        {
           "name": "Kevin Smits",
-          "position": "11U C Assistant Coach",
+          "position": "11U D Assistant Coach",
           "reg_id": "5703067"
+        },
+        {
+          "name": "Mike Nesdoly",
+          "position": "11U D Assistant Coach",
+          "reg_id": "6179677"
+        },
+        {
+          "name": "Nick Mccallum",
+          "position": "11U D Assistant Coach",
+          "reg_id": "6610225"
+        },
+        {
+          "name": "Rob Nutma",
+          "position": "15U D Assistant Coach",
+          "reg_id": "6670534"
+        },
+        {
+          "name": "Ryan Macmillan",
+          "position": "15U D Assistant Coach",
+          "reg_id": "6776531"
         },
         {
           "name": "Stephen Szmiett",
@@ -190,9 +680,14 @@
           "reg_id": "6754464"
         },
         {
+          "name": "Terry Wilson",
+          "position": "13U D Head Coach",
+          "reg_id": "6660354"
+        },
+        {
           "name": "Tom Wheeler",
           "position": "SENIOR AA Assistant Coach",
-          "reg_id": "6229837"
+          "reg_id": "6229837 - Baseball Canada profile not found"
         }
       ]
     }
